@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 16: Select, Textarea and Buttons</title>
+</head>
+<body>
+  <h1>Course Feedback Form</h1>
+
+  <form>
+    <p>
+      <label for="course">Choose a course:</label>
+      <select id="course" name="course">
+        <option value="">-- Select a course --</option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="feedback">Your feedback:</label><br>
+      <textarea id="feedback" name="feedback" rows="5" cols="40"></textarea>
+    </p>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Clear</button>
+    <button type="button">Regular Button</button>
+
+  </form>
+</body>
+</html>
